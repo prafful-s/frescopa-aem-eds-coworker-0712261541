@@ -1,15 +1,14 @@
 {
   "mappings": [
-    "/content/we-healthcare/language-masters/en:/",
-    "/content/we-healthcare/language-masters/en/:/en/",
-    "/content/we-healthcare/configuration:/.helix/config.json",
-    "/content/we-healthcare/metadata:/metadata.json",
-    "/content/we-healthcare/redirects:/redirects.json",
-    "/content/we-healthcare/graphql:/graphql.json",
-    "/content/we-healthcare/placeholders:/placeholders.json"
+    "/content/politi/frescopa-20261207-104044/language-masters/en:/",
+    "/content/politi/frescopa-20261207-104044/language-masters/en/:/en/",
+    "/content/politi/frescopa-20261207-104044/configuration:/.helix/config.json",
+    "/content/politi/frescopa-20261207-104044/metadata:/metadata.json",
+    "/content/politi/frescopa-20261207-104044/redirects:/redirects.json",
+    "/content/politi/frescopa-20261207-104044/placeholders:/placeholders.json"
   ],
   "includes": [
-    "/content/we-healthcare/",
-    "/content/dam/we-healthcare/"
+    "/content/politi/frescopa-20261207-104044/",
+    "/content/dam/politi/frescopa-20261207-104044/"
   ]
 }
